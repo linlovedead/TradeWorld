@@ -1,5 +1,53 @@
 # Что нового / What's new
 
+## Beta 0.16.3 — 30.11.2026 · Бета 0.16.3
+
+Magnates now fight each other for markets, notice your expansion, and respond to it. National currencies change what it costs to repay a loan and how much a foreign deposit is worth to your holding.
+
+### Living world and rivals
+
+- **Companies compete for market share** — Idle capacity has a cost. Executives drive research, new companies enter the market, and struggling businesses can fail.
+- **Magnates travel and fight for markets** — They sign deals, build through their own companies, and compete with each other. The Companies map mode shows their presence, and portraits appear where you know people to be.
+- **A rival can come after your market** — A magnate close to your size can react to your expansion into a shared market and call to warn you. The Rivals tab tracks the dispute. You can end it by giving up that market.
+- **Price cartels** — Producers can agree on prices and restrict output. Propose an agreement or accept an invitation. Members monitor quotas and can break up when the deal stops paying.
+
+### National currencies and banking
+
+- **Exchange rates evolve in every game** — Reserves, inflation, policy rates, wars, and sanctions all affect currencies. Choose the currency for company cash and your wallet, and see exchange fees and new balances before you confirm.
+- **The dollar starts as the leading reserve currency** — The currency menu shows the current leader and its reserve share. Countries can settle trade in their own currencies, join a currency union, or found a common currency. Heads of state negotiate directly and business owners can lobby. Gold can be held as reserves and savings.
+- **Loans and deposits have a contract currency** — Finances and loans compares rates, currencies, and limits across banks. The same bank can lend in dollars and take a deposit in euros. FX changes alter the value of payments in your cash currency while the debt stays denominated in its original currency. World companies can also borrow from named banks.
+- **Set rates at your own bank** — Enable currencies and set a separate deposit and lending rate for each one. The bank attracts deposits and lends to companies. New deposits keep the rate agreed at opening.
+
+### Construction, reports, and saves
+
+- **Named factory templates** — Save goods, production-line shares, supplies, and sales. Reuse a template in a fresh campaign. Internal supplies carry over, while connections to buildings and contracts from another campaign fall back to the market. Thanks to notchris12 and remullian for the suggestion.
+- **Construction guidance by difficulty** — Easy mode shows a profit forecast, normal mode explains how to compare supply and demand, and hard mode shows the market data. Construction costs, loans, and forecasts use your cash currency.
+- **Reports and interface** — The profit report now accounts for changes in shop inventory. Loans, taxes, and the profit chart use your cash currency. Currency diplomacy buttons and province city lists wrap onto new lines.
+- **Saves** — 0.16.2 saves load in 0.16.3. Format 120 saves currency contracts, bank rates, and the market effects of active cartels. When an old Russian save is opened in English, some archived phone headlines and dates may remain in Russian.
+
+Магнаты теперь делят рынки между собой, замечают ваш рост и отвечают на него. В этом же обновлении появились национальные валюты и банковские договоры, для которых курс действительно меняет цену долга и доход от вклада.
+
+### Живой мир и соперники
+
+- **Компании конкурируют за долю рынка** — Простой мощностей стоит денег. Руководители направляют исследования, новые компании выходят на рынок, а неудачные уходят с него.
+- **Магнаты ездят и ведут рыночные войны** — Они подписывают сделки, открывают производства через свои компании и соперничают между собой. Режим карты «Компании» показывает их присутствие, а портреты людей появляются там, где вы знаете об их местонахождении.
+- **У вас может появиться соперник** — Сопоставимый с вами магнат выбирает рынок, где вы пересеклись, и звонит с предупреждением. Его действия можно отслеживать во вкладке «Соперники». Из борьбы можно выйти, уступив рынок.
+- **Ценовые сговоры** — Производители могут согласовать цену и ограничить выпуск. Вы можете предложить соглашение или получить приглашение. Участники следят за квотами и пересматривают условия, когда соглашение теряет смысл.
+
+### Национальные валюты и банки
+
+- **Курсы меняются в каждой партии** — Резервы, инфляция, ставки, войны и санкции двигают курсы. Вы выбираете валюту кассы и кошелька и видите комиссию и будущий остаток до обмена.
+- **Доллар лидирует на старте** — Валютное меню показывает текущего лидера по мировым резервам и его долю. Страны могут договориться о расчётах в своих валютах или создать союз и общую валюту. Глава страны ведёт переговоры, бизнесмен может лоббировать решение. Золото можно держать в резервах и сбережениях.
+- **Кредиты и вклады в валюте договора** — В «Финансах и кредитах» сравниваются ставки, валюты и лимиты банков. Один банк может дать кредит в долларах и принять вклад в евро. Смена курса меняет стоимость платежа в валюте кассы, а номинал долга сохраняется в валюте договора. Компании мира тоже могут брать кредиты у конкретных банков.
+- **Свои банки** — На вкладке «Валюты» можно включить новые договоры по каждой доступной валюте и назначить отдельные ставки вкладов и кредитов. Банк привлекает вкладчиков и кредитует компании. Ставка нового вклада фиксируется при открытии.
+
+### Стройка, финансы и сохранения
+
+- **Именованные шаблоны заводов** — Сохраняются товары, доли линий, закупки и сбыт. Шаблон можно применить при стройке в другой партии. Поставки внутри завода переносятся, а привязки к зданиям и контрактам прежней партии переходят на рынок. Спасибо notchris12 и remullian за идею.
+- **Подсказки при стройке** — На лёгкой сложности виден прогноз прибыли. На обычной доступна подсказка по спросу и предложению. На высокой остаётся таблица рынка. Цена стройки, кредит и прогноз показаны в валюте кассы.
+- **Отчёт и интерфейс** — В отчёте учитывается изменение стоимости остатков на полках. Кредитный блок, налоги и график прибыли показаны в валюте кассы. Кнопки валютной дипломатии и списки городов провинции переносятся на новые строки.
+- **Сохранения** — Сейвы 0.16.2 загружаются. Новый формат 120 сохраняет валютные договоры, ставки банка и влияние действующих сговоров на рынок. В английском интерфейсе некоторые даты и архивные заголовки из старых русских сейвов могут остаться на русском.
+
 ## Beta 0.16.2 — 16.11.2026 · Бета 0.16.2
 **Computing and power: data centres, the cloud and AI models, your own power stations and power traded between countries, an IT office that makes games, and a new start screen.**
 
