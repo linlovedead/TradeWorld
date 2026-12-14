@@ -7,8 +7,10 @@
 <p align="center">
   <a href="https://github.com/linlovedead/TradeWorld/releases/latest/download/TradeWorld.zip"><img src="https://img.shields.io/badge/Download%20%2F%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-Windows%2064--bit-5c7e10?style=for-the-badge" alt="Download"></a>
   <a href="https://linlovedead.itch.io/trade-world"><img src="https://img.shields.io/badge/itch.io-Trade%20World-fa5c5c?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io"></a>
-  <br><sub>Free beta · English and Russian · zip ~96 MB · <a href="https://github.com/linlovedead/TradeWorld/releases">all versions</a> · <a href="CHANGELOG.md">what's new</a></sub>
+  <br><sub>Free beta · English and Russian · zip ~116 MB · <a href="https://github.com/linlovedead/TradeWorld/releases">all versions</a> · <a href="CHANGELOG.md">what's new</a></sub>
 </p>
+
+**0.16.4** · [Patch notes](https://linlovedead.github.io/TradeWorld/patch/0.16.4.html) · [Список изменений](https://linlovedead.github.io/TradeWorld/patch/0.16.4-ru.html)
 
 **[English](#english) · [Русский](#русский)**
 
@@ -43,7 +45,7 @@ Money turns into influence, and influence turns into laws. You build shops, plan
 2. Extract the archive **entirely** (right click → “Extract All…”).
 3. Run `tradeworld.exe`.
 
-Windows may warn about an unknown publisher: “More info → Run anyway”. Saves are kept in the `saves` folder next to the game.
+Saves normally live in **Documents → My Games → Trade World → saves**. See Game → Settings → Files for the exact path. Back up your 0.16.3 game and use a new slot when upgrading.
 
 **Requirements:** Windows 10/11 64-bit, a video card with OpenGL 3.3, 4 GB RAM, a screen of 1280×720 or more.
 **Language:** English or Russian — Settings → Language; the first start follows the language of Windows.
@@ -87,7 +89,7 @@ Big Thanks, Respect & Love: **altushka** and **ulya** — for the early food gra
 2. Распакуйте архив **целиком** (правой кнопкой → «Извлечь всё…»).
 3. Запустите `tradeworld.exe`.
 
-Windows может предупредить о неизвестном издателе: «Подробнее → Выполнить в любом случае». Сохранения лежат в папке `saves` рядом с игрой.
+Обычный путь к сохранениям — **Документы → My Games → Trade World → saves**. Точный путь можно посмотреть в меню «Игра → Настройки → Файлы». Перед обновлением сделайте копию партии из 0.16.3 и выберите новый слот.
 
 **Требования:** Windows 10/11 64 бит, видеокарта с OpenGL 3.3, 4 ГБ ОЗУ, экран от 1280×720.
 **Язык:** русский или английский — «Настройки → Язык»; при первом запуске — по языку Windows.
